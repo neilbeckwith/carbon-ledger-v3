@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # Full AI-use notice stays in the repository; site shows one footer sentence.
+      - run: rm -f NOTICE.md
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
